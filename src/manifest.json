@@ -1,12 +1,15 @@
 {
   "manifest_version": 2,
   "name": "Amazon Wishlist Filter",
-  "version": "1.3",
+  "version": "1.4",
   "description": "Filter out non-discounted items from Amazon wishlist.",
   "browser_specific_settings": {
     "gecko": {
       "id": "firefox.crewless774@simplelogin.com",
-      "strict_min_version": "58.0"
+      "strict_min_version": "58.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   },
   "permissions": [
